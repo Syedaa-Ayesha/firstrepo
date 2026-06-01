@@ -1,2 +1,2 @@
 # firstrepo
-this is fisrt repo
+this is first repo
